@@ -3,109 +3,116 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
   <title>Francisco Ocaña · Estudiante de Ciberseguridad</title>
   <meta name="description" content="Portafolio de Francisco Ocaña, estudiante de Ingeniería en Ciberseguridad en la UDLA, Ecuador.">
   <meta name="theme-color" content="#0d0f12">
   <link rel="stylesheet" href="css/styles.css">
+  <script src="js/i18n.js" defer></script>
 </head>
 <body>
 
   <header>
-    <nav aria-label="Secciones">
-      <a href="#presentacion">inicio</a>
-      <a href="#formacion">formación</a>
-      <a href="#experiencia">experiencia</a>
-      <a href="#aprendiendo">aprendiendo</a>
-      <a href="#habilidades">habilidades</a>
-      <a href="#contacto">contacto</a>
-    </nav>
+    <div class="barra">
+      <nav aria-label="Secciones">
+        <a href="#presentacion" data-i18n="nav.inicio">inicio</a>
+        <a href="#formacion" data-i18n="nav.formacion">formación</a>
+        <a href="#experiencia" data-i18n="nav.experiencia">experiencia</a>
+        <a href="#aprendiendo" data-i18n="nav.aprendiendo">aprendiendo</a>
+        <a href="#habilidades" data-i18n="nav.habilidades">habilidades</a>
+        <a href="#contacto" data-i18n="nav.contacto">contacto</a>
+      </nav>
+      <div class="idioma" role="group" aria-label="Idioma / Language">
+        <button type="button" data-lang="es" aria-pressed="true">ES</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
   </header>
 
   <main>
     <section id="presentacion">
       <h1>Francisco Ocaña</h1>
-      <p class="subtitulo">Estudiante de Ingeniería en Ciberseguridad · UDLA, Ecuador</p>
-      <p>Me interesan la ciberseguridad, el hacking ético y la IA aplicada al software. Busco mi primera pasantía para aprender en un equipo real.</p>
+      <p class="subtitulo" data-i18n="hero.subtitulo">Estudiante de Ingeniería en Ciberseguridad · UDLA, Ecuador</p>
+      <p data-i18n="hero.frase">Me interesan la ciberseguridad, el hacking ético y la IA aplicada al software. Busco mi primera pasantía para aprender en un equipo real.</p>
       <div class="botones">
-        <a class="boton" href="#experiencia">Ver proyecto</a>
+        <a class="boton" href="#experiencia" data-i18n="hero.boton">Ver proyecto</a>
         <a class="boton" href="https://www.linkedin.com/in/francisco-oca%C3%B1a-72a542452" target="_blank" rel="noopener noreferrer">LinkedIn</a>
       </div>
     </section>
 
     <section id="formacion">
-      <h2>&gt; formación</h2>
+      <h2 data-i18n="formacion.titulo">&gt; formación</h2>
       <div class="tarjeta">
-        <h3>Ingeniería en Ciberseguridad</h3>
-        <p class="etiqueta">Universidad de las Américas (UDLA) · 2026 – actualidad</p>
+        <h3 data-i18n="formacion.carrera">Ingeniería en Ciberseguridad</h3>
+        <p class="etiqueta" data-i18n="formacion.detalle">Universidad de las Américas (UDLA) · 2026 – actualidad</p>
       </div>
     </section>
 
     <section id="experiencia">
-      <h2>&gt; experiencia</h2>
+      <h2 data-i18n="exp.titulo">&gt; experiencia</h2>
       <div class="tarjetas">
         <article class="tarjeta">
-          <h3>Formación práctica en desarrollo de software con IA</h3>
-          <p class="etiqueta">Mentoría con un ingeniero de software senior · aprox. 1,5 meses · 2026</p>
+          <h3 data-i18n="exp.rol">Formación práctica en desarrollo de software con IA</h3>
+          <p class="etiqueta" data-i18n="exp.meta">Mentoría con un ingeniero de software senior · aprox. 1,5 meses · 2026</p>
           <ul>
-            <li>Aprendí a trabajar con spec-driven development: primero se escribe qué debe hacer el software y después se construye.</li>
-            <li>Redacté especificaciones y propuse ideas de distribución y colores de la interfaz.</li>
-            <li>Hice ajustes puntuales en zonas de la interfaz que no cuadraban.</li>
+            <li data-i18n="exp.li1">Aprendí a trabajar con spec-driven development: primero se escribe qué debe hacer el software y después se construye.</li>
+            <li data-i18n="exp.li2">Redacté especificaciones y propuse ideas de distribución y colores de la interfaz.</li>
+            <li data-i18n="exp.li3">Hice ajustes puntuales en zonas de la interfaz que no cuadraban.</li>
           </ul>
         </article>
 
         <article class="tarjeta">
-          <span class="insignia">Colaboración</span>
+          <span class="insignia" data-i18n="hb.insignia">Colaboración</span>
           <h3>Harbor &amp; Bean Operations Platform</h3>
-          <p class="etiqueta">Caso de estudio de una cadena ficticia de cafeterías</p>
-          <p>Plataforma de operaciones con portal de gerentes, panel ejecutivo y gestión de turnos. Stack: Next.js, React, Clerk, Vercel y Claude Code.</p>
-          <p>Colaboré en este proyecto durante mi formación. Ayudé a redactar especificaciones, propuse la distribución y los colores de algunas pantallas e hice ajustes puntuales en la interfaz. Aprendí de cerca cómo se construye una app real.</p>
-          <p><a href="https://hb-operation.vercel.app" target="_blank" rel="noopener noreferrer">Ver la demo</a></p>
+          <p class="etiqueta" data-i18n="hb.caso">Caso de estudio de una cadena ficticia de cafeterías</p>
+          <p data-i18n="hb.desc">Plataforma de operaciones con portal de gerentes, panel ejecutivo y gestión de turnos. Stack: Next.js, React, Clerk, Vercel y Claude Code.</p>
+          <p data-i18n="hb.rol">Colaboré en este proyecto durante mi formación. Ayudé a redactar especificaciones, propuse la distribución y los colores de algunas pantallas e hice ajustes puntuales en la interfaz. Aprendí de cerca cómo se construye una app real.</p>
+          <p><a href="https://hb-operation.vercel.app" target="_blank" rel="noopener noreferrer" data-i18n="hb.demo">Ver la demo</a></p>
         </article>
       </div>
     </section>
 
     <section id="aprendiendo">
-      <h2>&gt; aprendiendo</h2>
+      <h2 data-i18n="apr.titulo">&gt; aprendiendo</h2>
       <div class="tarjetas">
         <article class="tarjeta">
-          <h3>Ciberseguridad y hacking ético</h3>
-          <p>Estoy empezando con TryHackMe.</p>
+          <h3 data-i18n="apr.ciber.t">Ciberseguridad y hacking ético</h3>
+          <p data-i18n="apr.ciber.d">Estoy empezando con TryHackMe.</p>
         </article>
         <article class="tarjeta">
-          <h3>Java y desarrollo de software con IA</h3>
-          <p>Aprendo Java con apoyo de un ingeniero senior y veo de cerca spec-driven development y Claude Code.</p>
+          <h3 data-i18n="apr.java.t">Java y desarrollo de software con IA</h3>
+          <p data-i18n="apr.java.d">Aprendo Java con apoyo de un ingeniero senior y veo de cerca spec-driven development y Claude Code.</p>
         </article>
       </div>
     </section>
 
     <section id="habilidades">
-      <h2>&gt; habilidades blandas</h2>
+      <h2 data-i18n="hab.titulo">&gt; habilidades blandas</h2>
       <div class="tarjetas">
         <article class="tarjeta">
-          <h3>Aprendizaje activo</h3>
-          <p>Aprendo por mi cuenta; en pocas semanas pasé de cero a escribir especificaciones para una app real.</p>
+          <h3 data-i18n="hab.apr.t">Aprendizaje activo</h3>
+          <p data-i18n="hab.apr.d">Aprendo por mi cuenta; en pocas semanas pasé de cero a escribir especificaciones para una app real.</p>
         </article>
         <article class="tarjeta">
-          <h3>Comunicación efectiva</h3>
-          <p>Convierto ideas en especificaciones claras que otros pueden construir.</p>
+          <h3 data-i18n="hab.com.t">Comunicación efectiva</h3>
+          <p data-i18n="hab.com.d">Convierto ideas en especificaciones claras que otros pueden construir.</p>
         </article>
         <article class="tarjeta">
-          <h3>Adaptabilidad</h3>
-          <p>Me adapto a temas nuevos y a horarios exigentes.</p>
+          <h3 data-i18n="hab.ada.t">Adaptabilidad</h3>
+          <p data-i18n="hab.ada.d">Me adapto a temas nuevos y a horarios exigentes.</p>
         </article>
         <article class="tarjeta">
-          <h3>Resolución de problemas</h3>
+          <h3 data-i18n="hab.res.t">Resolución de problemas</h3>
         </article>
         <article class="tarjeta ancha">
-          <h3>Liderazgo</h3>
+          <h3 data-i18n="hab.lid.t">Liderazgo</h3>
         </article>
       </div>
     </section>
 
     <section id="contacto">
-      <h2>&gt; contacto</h2>
-      <p>¿Hablamos? Escríbeme por LinkedIn.</p>
+      <h2 data-i18n="con.titulo">&gt; contacto</h2>
+      <p data-i18n="con.texto">¿Hablamos? Escríbeme por LinkedIn.</p>
       <div class="botones">
         <a class="boton" href="https://www.linkedin.com/in/francisco-oca%C3%B1a-72a542452" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <a class="boton" href="https://github.com/francisocana" target="_blank" rel="noopener noreferrer">GitHub</a>
@@ -115,7 +122,7 @@
 
   <footer>
     <p class="etiqueta">© 2026 Francisco Ocaña ·
-      <a href="https://github.com/francisocana/francisocana.github.io" target="_blank" rel="noopener noreferrer">Código de esta web</a></p>
+      <a href="https://github.com/francisocana/francisocana.github.io" target="_blank" rel="noopener noreferrer" data-i18n="foot.codigo">Código de esta web</a></p>
   </footer>
 
 </body>
