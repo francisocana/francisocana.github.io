@@ -33,6 +33,7 @@
     'apr.titulo': '> learning',
     'apr.ciber.t': 'Cybersecurity and ethical hacking',
     'apr.ciber.d': "I'm getting started with TryHackMe.",
+    'apr.ciber.link': 'View my TryHackMe profile',
     'apr.java.t': 'Java and AI-assisted software development',
     'apr.java.d': 'I am learning Java with the support of a senior engineer, and I see spec-driven development and Claude Code up close.',
     'hab.titulo': '> soft skills',
@@ -43,7 +44,9 @@
     'hab.ada.t': 'Adaptability',
     'hab.ada.d': 'I adapt to new topics and to demanding schedules.',
     'hab.res.t': 'Problem solving',
+    'hab.res.d': "When I can't find a solution, I look for several alternatives instead of settling on one.",
     'hab.lid.t': 'Leadership',
+    'hab.lid.d': 'In the Learning and Leadership course of my degree I coordinate group projects and check that everything is in order before delivery. I am still learning.',
     'con.titulo': '> contact',
     'con.texto': "Let's talk. Reach me on LinkedIn.",
     'foot.codigo': 'Source code of this site'
